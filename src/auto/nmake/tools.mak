@@ -4,7 +4,6 @@
 # 2023-11-28, Restorer, <restorer@mail2k.ru>
 #
 
-CP = copy /Y
 LS = dir
 MKD = mkdir
 MV = move /Y
